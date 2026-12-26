@@ -19,7 +19,7 @@ A zero-server, client-side static web app that analyzes any Chess.com player's o
 - **Dynamic Design:** Dark and light themes with a subtle animated purple–blue aurora background and responsive layout.
 
 ## Screenshots
-<img width="1024" height="506" alt="image" src="https://github.com/user-attachments/assets/bc93efb9-9ca5-4924-aa4c-2786db8e92ea" />
+<img width="512" height="253" alt="image" src="https://github.com/user-attachments/assets/bc93efb9-9ca5-4924-aa4c-2786db8e92ea" />
 <img width="512" height="253" alt="image" src="https://github.com/user-attachments/assets/412946f8-35c7-4ef3-b585-cfd56939216c" />
 <img width="512" height="253" alt="image" src="https://github.com/user-attachments/assets/7b057be8-be27-44a3-9462-ea77e7f49627" />
 <img width="512" height="253" alt="image" src="https://github.com/user-attachments/assets/5e814c77-533c-43b9-9f5e-a33a6a8e9e02" />
