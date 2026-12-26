@@ -82,8 +82,11 @@ This tool is not officially affiliated with Chess.com. All data is processed dir
 
 ### Ekran Görüntüleri
 
-![Genel Görünüm (TR)](docs/overview-tr.jpg)
-![Alt Varyasyon ve Zayıf Nokta (TR)](docs/drilldown-tr.jpg)
+<img width="512" height="253" alt="image" src="https://github.com/user-attachments/assets/adaa8f38-c41f-46fe-94b5-185e7e84b3c0" />
+<img width="512" height="253" alt="image" src="https://github.com/user-attachments/assets/c817f897-6db2-4aad-8f37-539e08431e85" />
+<img width="512" height="253" alt="image" src="https://github.com/user-attachments/assets/4054d3e4-8d35-4928-b05a-0d7305dfdb00" />
+<img width="512" height="253" alt="image" src="https://github.com/user-attachments/assets/b4c26977-3b08-4008-899a-863199c491d4" />
+
 
 ### Kurulum ve Yerelde Çalıştırma
 
