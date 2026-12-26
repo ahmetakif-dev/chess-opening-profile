@@ -4,6 +4,8 @@
 
 A zero-server, client-side static web app that analyzes any Chess.com player's opening repertoire directly in the browser using the Chess.com Public API — showing which openings earn points and which ones cost you.
 
+https://ahmetakif-dev.github.io/chess-opening-profile/
+
 ## Features
 
 - **Zero-Server & Free Architecture:** All API requests and calculations run directly in the user's browser (no central rate-limit bottleneck and no hosting cost).
