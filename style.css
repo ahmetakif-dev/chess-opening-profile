@@ -227,8 +227,19 @@ input[type=number] { width: 104px; }
 .range-head {
   display: flex;
   justify-content: space-between;
-  align-items: baseline;
+  align-items: center;
   gap: 8px;
+}
+
+.range-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.range-field .info-tip::after {
+  left: -8px;
+  right: auto;
 }
 
 .range-val {

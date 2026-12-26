@@ -11,7 +11,9 @@ const I18N = {
     userLabel: 'Kullanıcı adı',
     userPlaceholder: 'ör. hikaru',
     limitLabel: 'Oyun limiti',
+    limitInfo: 'Chess.com\'dan en güncel aydan geriye doğru toplam kaç uygun oyunun çekilip analiz edileceğini belirler. Değiştirince Analiz et\'e basman gerekir.',
     minLabel: 'En az oyun',
+    minInfo: 'Bir açılışın En iyi skor ve En büyük zayıf nokta kartlarına girmesi için en az kaç kez oynanmış olması gerektiğini belirler. Değişince sonuçlar anlık güncellenir.',
     submit: 'Analiz et',
     white: 'Beyaz',
     black: 'Siyah',
@@ -64,7 +66,9 @@ const I18N = {
     userLabel: 'Username',
     userPlaceholder: 'e.g. hikaru',
     limitLabel: 'Game limit',
+    limitInfo: 'Sets how many eligible recent games are fetched and analyzed from Chess.com. Click Analyze to apply changes.',
     minLabel: 'Min games',
+    minInfo: 'Sets the minimum games needed for an opening to qualify for Best score and Biggest weak spot. Updates results instantly.',
     submit: 'Analyze',
     white: 'White',
     black: 'Black',
@@ -164,7 +168,11 @@ function applyStaticTranslations() {
   $('label-user').textContent = dict.userLabel;
   $('user').placeholder = dict.userPlaceholder;
   $('label-limit').textContent = dict.limitLabel;
+  $('tip-limit').dataset.tip = dict.limitInfo;
+  $('tip-limit').setAttribute('aria-label', dict.limitInfo);
   $('label-min').textContent = dict.minLabel;
+  $('tip-min').dataset.tip = dict.minInfo;
+  $('tip-min').setAttribute('aria-label', dict.minInfo);
   $('submit-btn').textContent = dict.submit;
   $('btn-white').textContent = dict.white;
   $('btn-black').textContent = dict.black;
