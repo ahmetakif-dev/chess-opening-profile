@@ -21,14 +21,22 @@
   </header>
 
   <form id="form" class="card">
-    <label><span id="label-user">Kullanıcı adı</span>
+    <label class="user-field"><span id="label-user">Kullanıcı adı</span>
       <input id="user" placeholder="ör. hikaru" required autocomplete="off" spellcheck="false">
     </label>
-    <label><span id="label-limit">Oyun limiti</span>
-      <input id="limit" type="number" value="300" min="50" max="1000" step="50">
+    <label class="range-field">
+      <span class="range-head">
+        <span id="label-limit">Oyun limiti</span>
+        <strong id="limit-val" class="range-val">300</strong>
+      </span>
+      <input id="limit" class="range-slider" type="range" value="300" min="50" max="1000" step="50">
     </label>
-    <label><span id="label-min">En az oyun</span>
-      <input id="min" type="number" value="10" min="1" max="100">
+    <label class="range-field">
+      <span class="range-head">
+        <span id="label-min">En az oyun</span>
+        <strong id="min-val" class="range-val">10</strong>
+      </span>
+      <input id="min" class="range-slider" type="range" value="10" min="1" max="100" step="1">
     </label>
     <button type="submit" id="submit-btn">Analiz et</button>
   </form>

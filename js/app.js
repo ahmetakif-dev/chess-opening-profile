@@ -446,7 +446,20 @@ for (const id of ['color', 'first-move', 'tc']) {
   });
 }
 
-$('min').addEventListener('input', render);
+function updateRange(input, valueEl) {
+  const min = Number(input.min) || 0;
+  const max = Number(input.max) || 100;
+  const val = Number(input.value);
+  const pct = max > min ? ((val - min) / (max - min)) * 100 : 0;
+  input.style.setProperty('--p', `${pct}%`);
+  valueEl.textContent = val;
+}
+
+$('limit').addEventListener('input', () => updateRange($('limit'), $('limit-val')));
+$('min').addEventListener('input', () => {
+  updateRange($('min'), $('min-val'));
+  render();
+});
 
 $('baseline').addEventListener('click', e => {
   const btn = e.target.closest('button[data-tc]');
@@ -481,4 +494,6 @@ $('results').addEventListener('click', e => {
   $('results').querySelector(`button[data-i="${toggleBtn.dataset.i}"]`)?.focus();
 });
 
+updateRange($('limit'), $('limit-val'));
+updateRange($('min'), $('min-val'));
 applyStaticTranslations();
