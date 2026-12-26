@@ -186,6 +186,8 @@ form {
   gap: 12px;
   align-items: flex-end;
   margin: 18px 0 12px;
+  position: relative;
+  z-index: 5;
 }
 
 .filters {
