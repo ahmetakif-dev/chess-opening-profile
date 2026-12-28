@@ -202,15 +202,23 @@ async function load() {
   render();
 
   const btn = $('submit-btn');
+  const panel = $('loading-panel');
+  const bar = $('bar');
+  const fill = $('bar-fill');
+  const loadText = $('loading-text');
   btn.disabled = true;
-  $('bar').hidden = false;
-  $('bar').value = 0;
-  setStatus(t().fetching);
+  panel.hidden = false;
+  fill.style.width = '0%';
+  bar.setAttribute('aria-valuenow', '0');
+  loadText.textContent = t().fetching;
+  setStatus('');
 
   try {
     const result = await fetchGames(state.user, state.tc, limit, signal, (n, scanned, totalMonths) => {
-      $('bar').value = Math.min(1, n / limit);
-      setStatus(t().progress(n, limit, scanned, totalMonths));
+      const pct = Math.min(100, Math.round((n / limit) * 100));
+      fill.style.width = `${pct}%`;
+      bar.setAttribute('aria-valuenow', String(pct));
+      loadText.textContent = t().progress(n, limit, scanned, totalMonths, pct);
     });
     if (signal.aborted) return;
 
@@ -225,7 +233,8 @@ async function load() {
     $('baseline').hidden = true;
   } finally {
     if (!signal.aborted) {
-      $('bar').hidden = true;
+      panel.hidden = true;
+      loadText.textContent = '';
       btn.disabled = false;
     }
   }
